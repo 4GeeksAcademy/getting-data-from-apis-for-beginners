@@ -38,7 +38,7 @@
   "bugsLink": "https://github.com/learnpack/learnpack/issues/new",
   "graded": true,
   "grading": "isolated",
-  "localhostOnly": true,
+  "localhostOnly": false,
   "editor": {
     "version": "5.0",
     "agent": "vscode",
