@@ -6,6 +6,6 @@
   "scripts": {
     "api": "node api/server.js",
     "test:sample": "jest \"exercises/01-first-get/test.js\" --runInBand",
-    "setup:learnpack": "npm i @learnpack/learnpack@5.0.13 -g && learnpack plugins:install @learnpack/node@1.1.15"
+    "setup:learnpack": "npm i @learnpack/learnpack@5.0.366 -g && learnpack plugins:install @learnpack/node@1.1.15"
   }
 }
